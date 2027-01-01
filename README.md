@@ -1,2 +1,2 @@
 This is a read me on git properly
-This project is about learning git
+This project is git and it is really interesting
